@@ -1,4 +1,4 @@
-In the following, "the Library" refers to the files that form the Oma
+In the following, "the Library" refers to the files that form this
 library.
 
 The Library is distributed under the terms of the GNU Library General
